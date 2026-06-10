@@ -118,7 +118,7 @@ Delivered 13 ML/DL projects including classification, regression, person detecti
 
 I'm open to **AI/ML roles, internships, freelance projects, and research collaborations**.
 
-- 📧 [muzammilsaleem74@gmail.com](mailto:muzammilsaleem74@gmail.com)
+- 📧 [muzammilsaleemshaikh@gmail.com](mailto:muzammilsaleemshaikh@gmail.com)
 - 💼 [LinkedIn](https://pk.linkedin.com/in/muzammil-saleem-shaikh-859194177)
 - 🐙 [GitHub](https://github.com/muzammil74)
 
